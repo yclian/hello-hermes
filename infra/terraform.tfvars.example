@@ -1,0 +1,4 @@
+project_id        = "com-yclian-tools"
+region            = "us-central1"
+topic_name        = "hermes-events"
+subscription_name = "hermes-events-sub"
